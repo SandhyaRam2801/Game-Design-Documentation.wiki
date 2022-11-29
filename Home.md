@@ -1,1 +1,60 @@
-sdsd
+# THE OUTBREAK 2020...
+### TAG LINE: Greatness from Small Beginnings
+## GAME OVERVIEW 
+### GAME CONCEPT
+The concept is a 3D adventures and puzzle solving game that is playable in
+ 3rd person viewpoint. It will be set in a slam area of India in the world that has been ravaged by a terrifying disease caused by Roy and his team.
+### 3RD PERSON
+Player will be able to switch between 3rd person and the journal  
+view at any time during gameplay. It will have advantages and
+disadvantages.
+### TARGET AUDIENCE
+The game is targeted to a very large audience. It is targeted towards ages 13
+and up. Let’s face it, who wants to be a hero by saving the world?
+### GENRE
+The game is going to be an action-adventures. It is taking characteristics from
+puzzle solving, action-adventure games, and other single player games.
+### STORY
+Poor, brave, and an orphan, Yash wants to find easy money and establish himself in life. He discovers a small gem with a design, an old empty bag with Pancha Mahaboota printed on it, an antique locket, one magnifying lens, and a diary with information written on one side on the roof. His grandfather [ayurvedic practitioners] narrates the diary, which he opens and begins to read.
+
+In 2020, a new, unidentified virus will infect the entire world and cause a large number of deaths, according to [past- 1960's]. The medication is also in your hands.
+The fusion of Pancha Mahaboota.
+
+Vayu (air)
+ 
+Jala (water) 
+
+Ether (spirit) 
+
+Prithvi (Earth) 
+
+Teja   (fire)
+
+![image](https://user-images.githubusercontent.com/115366046/204438634-566d3e69-4819-4851-ac87-3fc68025dd51.png)
+
+The Roy's people (the opposition) learned about the possible issue and the potential solution [5 gems], so they desired it and also attempted to steal our Mahaboota. The gem was divided into five locations, each with a name, for the gem's safety. Its combination has the potential to eradicate the infection and the affected individuals by 2020. Yash now has the water gem and knows the name of the location where his grandfather found the original gem. The first puzzle begins there. after figuring out the temple's first puzzle. He will discover the second puzzle's solution. Where he meets a girl (carrying the remaining pages of his diary), they will talk about the pages, the information, etc.
+
+Yash and the thieves will meet in the second level, where there will be some fight scenes and weapons. While the fight hero would have lost the water gem, all he had were some guns and ammo, allowing Yash and the girl to escape from that location. With the aid of the diary, he will move on to the game's second level. 
+![image](https://user-images.githubusercontent.com/115366046/204439432-76eb62da-2082-460e-bf88-abc703c20a58.png)
+ 
+
+END OF THE GAME: HE WILL COMBINE ALL THE GEMS AND CURE THE INFECTION.
+## GAME PLAY
+### OBJECTIVES
+In this game, you will explore the world. You need to collect all gems, solve the puzzles and find the medicine. You may need to use the power-ups to help you in this very important mission!
+
+### GAME PROGRESSION
+The game will be created in a wide range of gameplay modes: 1v1, 2v2. Each map has its own unique design, so there is always something new to discover. Working on improving the game performance as well as adding new maps/level art in future.
+
+### CHALLENGE STRUCTURE
+Puzzles in the games begin with very simple form, but as players advance, they start to recognize patterns, so that they can solve more advanced puzzles. The player can also use different strategies for solving puzzles.
+
+### PLAY FLOW
+## CHARACTER
+## MECHANICS
+
+
+
+
+
+

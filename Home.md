@@ -56,18 +56,23 @@ Cinematic at the first will say about the story of the game in the beginning. Th
 
 IN GAME:
 
-Collectibles
-Abilities
-New areas
-New characters
-Cut scene
-Hit points (Damage)
-Game over
+* Collectibles
+* Abilities
+* New areas
+* New characters
+* Cut scene
+* Hit points (Damage)
+* Game over
 
 
 ## CHARACTER
+
 ### YASH
 Main character of the game (Hero)
+
+Physical characteristics
+
+
 * Fighter
 * High health score
 * Attack and Defense
@@ -85,6 +90,10 @@ Main character of the game (Hero)
 
 ### PALLAVI
 The supporting character of the game 
+
+Physical characteristics
+
+
 * High health score
 * Defense
 * stealing
@@ -94,12 +103,67 @@ The supporting character of the game
 * Helping Yash
 * Knowledge of healing herbs. 
 
+![image](https://user-images.githubusercontent.com/115366046/204445532-1d999440-94e1-4a0f-a9b4-8a7edaabf2cb.png)
+
+![image](https://user-images.githubusercontent.com/115366046/204445551-df900b37-162a-4938-979c-0f54234cef1c.png)
+
+### ROY
+ The villain of the game.
+
+Physical characteristics
+
+* Attack and defense
+* Most powerful character
+* Best weapons and armor
+* High health score
+* Hack and slash style game play
+* Stealing
+* Fighting from a distance
+* Catastrophic Damage
+* Crowd control
+* Spread diseases
+* Multiple damages simultaneously
+* Body suit holder
+
+![image](https://user-images.githubusercontent.com/115366046/204446380-6625aee1-e865-4483-852a-e72dc0d42ffd.png)
 
 
+![image](https://user-images.githubusercontent.com/115366046/204446399-fdfa2c37-fd3c-4628-a948-eaa3ff1f9363.png)
 
 
 
 ## MECHANICS
+This is the model of the universe that the game work under.
+### RULES
+* Avoid making contact with other people while you are in the affected area. If so, the player contracts the disease, and the game resets at the previous checkpoint.
+* Take the ammunition and necessary weapons from the deceased.
+* Always replace the bodysuit to maintain your immunity against illness.
+### PHYSICS
+The Physics planned for the game is Rigid-body as well as soft-body simulation. Will have some of solids that do not exist in the real world. Some architecture from real world as reference. 
+  
+### OBJECTS
+For picking up objects is F
+and the movements is invert keys WASD
+
+### ACTIONS
+* Turns
+* Different types of movements (running, crawling, jumping)
+* Time limit
+* Collection/gathering
+* Shooting
+* Switching weapons
+* Pushing/Pulling Objects
+* Aiming
+
+
+### COMBAT
+This game has conflict between Hero and the villain and his group in different levels. 
+ 
+## INTERFACE
+
+
+
+
 
 
 

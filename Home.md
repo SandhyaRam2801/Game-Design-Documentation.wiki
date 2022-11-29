@@ -49,8 +49,56 @@ The game will be created in a wide range of gameplay modes: 1v1, 2v2. Each map h
 ### CHALLENGE STRUCTURE
 Puzzles in the games begin with very simple form, but as players advance, they start to recognize patterns, so that they can solve more advanced puzzles. The player can also use different strategies for solving puzzles.
 
-### PLAY FLOW
+### GAME FLOW
+![image](https://user-images.githubusercontent.com/115366046/204442841-2583171f-90a2-4831-8e20-8463b9a05537.png)
+
+Cinematic at the first will say about the story of the game in the beginning. Then comes the menu (as in the flow chart)
+
+IN GAME:
+
+Collectibles
+Abilities
+New areas
+New characters
+Cut scene
+Hit points (Damage)
+Game over
+
+
 ## CHARACTER
+### YASH
+Main character of the game (Hero)
+* Fighter
+* High health score
+* Attack and Defense
+* Hack and slash-style
+* Stealing to complete missions
+* Playing stealth 
+* Solving the puzzles
+
+
+
+![image](https://user-images.githubusercontent.com/115366046/204444805-4aafe31e-21ee-470e-a548-eab41ade17cd.png)
+
+![image](https://user-images.githubusercontent.com/115366046/204444824-5980298e-ad01-464a-8285-1e9458e9a3cc.png)
+
+
+### PALLAVI
+The supporting character of the game 
+* High health score
+* Defense
+* stealing
+* Finding places to hide
+* Strategical
+* Learn enemies' abilities
+* Helping Yash
+* Knowledge of healing herbs. 
+
+
+
+
+
+
 ## MECHANICS
 
 

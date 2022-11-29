@@ -64,6 +64,21 @@ IN GAME:
 * Hit points (Damage)
 * Game over
 
+## GAME WORLD
+Use of temple structure
+
+Feel of Indian Ethnicity
+
+
+Connections to other level through puzzles
+
+Unknown facts
+
+Ancient Statue
+
+Different type of landforms
+
+
 
 ## CHARACTER
 
@@ -158,6 +173,17 @@ and the movements is invert keys WASD
 
 ### COMBAT
 This game has conflict between Hero and the villain and his group in different levels. 
+
+## LEVELS
+### EASIER THAN EASY
+This level is for very basic player, to get an idea about the game.
+### BEGINNER 
+This level starts a bit of complications.
+### STANDARD
+Player in this level will face more hard puzzles and have to act quick.
+
+### EXPERT
+Player in this level will have less time to finish the levels and needs to play in stealth mode.
  
 ## INTERFACE
 ### CONTROL SYSTEM

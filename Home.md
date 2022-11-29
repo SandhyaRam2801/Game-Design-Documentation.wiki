@@ -160,6 +160,35 @@ and the movements is invert keys WASD
 This game has conflict between Hero and the villain and his group in different levels. 
  
 ## INTERFACE
+### CONTROL SYSTEM
+The game player has to control the game through the following keys:
+
+W - Forward movement
+
+A - left side movement
+
+S - Backward movement
+
+D - Right side movement
+
+c - Crouch 
+
+J - Journal
+
+F - Attach/puzzle
+
+Space - Jump
+
+Enter - Interaction with puzzle
+
+## APPENDICES
+### MODEL AND TEXTURE 
+The temple architecture is from Marketplace.
+
+
+The assets and materials creation are from Mega Scans.
+
+
 
 
 
